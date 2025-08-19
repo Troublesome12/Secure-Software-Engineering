@@ -1,0 +1,60 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Log files
+*.log
+
+# Dependency folders (generated)
+node_modules/
+vendor/
+venv/
+.env
+
+# Build and distribution folders
+dist/
+build/
+out/
+target/
+
+# Temporary or backup files
+*.tmp
+*.swp
+*.bak
+*.old
+*~
+
+# Compiled source code
+*.pyc               # Python
+*.class             # Java
+*.o                 # C/C++
+*.exe
+*.dll
+
+# Package management lock files (optional, team-dependent)
+package-lock.json
+yarn.lock
+Pipfile.lock
+
+# Coverage/test reports
+coverage/
+*.lcov
+
+# Database files
+*.sqlite
+*.db
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Miscellaneous
+exams
+/exams/
+exams/
+**/exams/
